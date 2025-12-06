@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+#map {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Leaflet marker styles */
+.leaflet-marker-icon,
+.leaflet-marker-shadow {
+    transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+/* Improve marker visibility */
+.leaflet-marker-icon {
+    filter: drop-shadow(0 0 2px rgba(0,0,0,0.5));
+}
